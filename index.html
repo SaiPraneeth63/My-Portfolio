@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Praneeth Konduru – Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="layout">
+
+  <aside class="side">
+    <h1>Lakshmi Sai Praneeth Konduru</h1>
+    <p class="role">B.Tech student in Computer Science (AI/ML), Bengaluru</p>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="contact">
+      <a href="mailto:lakshmisaipraneeth36@gmail.com">lakshmisaipraneeth36@gmail.com</a>
+      <a href="tel:+918978464527">+91 89784 64527</a>
+      <a href="https://www.linkedin.com/in/konduru-lakshmi-sai-praneeth-abba75382/">LinkedIn</a>
+      <a href="https://github.com/saipraneeth63">GitHub</a>
+    </div>
+  </aside>
+
+  <main>
+    <section>
+      <p class="lead">I build small, working tools that explain how things work: language models, streaming APIs and personal finance. I am a first-year student at Newton School of Technology, and I am looking for software engineering or AI/ML work.</p>
+      <a class="btn" href="#projects">See what I built</a>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <article class="project">
+        <header><h3>LLM Pipeline Explorer</h3></header>
+        <div class="body">
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Plotly.js</li><li>Transformers.js</li></ul>
+          <p>A single-file web app, with nothing to install, that shows how a language model reads text, from tokenization to 3D embeddings.</p>
+          <p>It has a custom word-level tokenizer with a live vocabulary-size slider and subword fallback for unknown words. Embeddings are built two ways, by spelling (character 3-grams) and by meaning (MiniLM running in the browser), then reduced to 3D with cosine similarity ranking.</p>
+          <a class="go" href="https://saipraneeth63.github.io/LLM_PIPELINE/">Open live demo</a>
+        </div>
+      </article>
+
+      <article class="project">
+        <header><h3>LLM Playground</h3></header>
+        <div class="body">
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Groq API</li><li>SSE</li></ul>
+          <p>A single-file clone of the Groq console playground that streams answers live from the Groq API, with the API key managed at runtime.</p>
+          <p>It analyzes your prompt as you type (few-shot examples, chain-of-thought, role, format constraints), renders Markdown safely, and shows time to first token, tokens per second, token usage and rate limits. You can cancel a stream and copy ready-made curl and Python snippets.</p>
+          <a class="go" href="https://saipraneeth63.github.io/LLM_PLAYGROUND/">Open live demo</a>
+        </div>
+      </article>
+
+      <article class="project">
+        <header><h3>Expense &amp; Budget Analytics CLI</h3></header>
+        <div class="body">
+          <ul class="tags"><li>Python</li><li>Standard library</li><li>CSV</li></ul>
+          <p>A modular command-line app built only with the Python standard library. It tracks daily expenses, manages budgets by category, watches spending limits and exports reports to CSV.</p>
+          <a class="go" href="https://saipraneeth63.github.io/expense-budget-cli/">View project</a>
+        </div>
+      </article>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <div class="about">
+        <div class="box">
+          <h3>Education</h3>
+          <p>B.Tech, Computer Science and Engineering (AI/ML)</p>
+          <p class="meta">Newton School of Technology, with S-VYASA. Aug 2026 to present.</p>
+        </div>
+        <div class="box">
+          <h3>Skills</h3>
+          <ul class="skills"><li>Python</li><li>HTML</li><li>CSS</li></ul>
+          <p class="meta note">Also: open-source contributions (NST-DevForge), hackathons and freelance web work.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="cta">
+      <h2>Let’s build something</h2>
+      <p>Open to software engineering and AI/ML opportunities.</p>
+      <a class="btn" href="mailto:lakshmisaipraneeth36@gmail.com">Send an email</a>
+    </section>
+  </main>
+
+</div>
+</body>
+</html>
