@@ -2,6 +2,9 @@
 
 Personal portfolio website of **Lakshmi Sai Praneeth Konduru**, a first-year B.Tech Computer Science (AI/ML) student at Newton School of Technology in partnership with S-VYASA, based in Bengaluru.
 
+## Live Link
+ https://saipraneeth63.github.io/My-Portfolio/
+
 
 
 ## About
